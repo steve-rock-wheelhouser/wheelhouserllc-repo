@@ -1,3 +1,43 @@
+Package: web-browser
+Version: 0.24.2-1
+Section: web
+Priority: optional
+Architecture: all
+Essential: no
+Maintainer: Steve Rock <steve.rock@wheelhouser.com>
+Depends: python3, python3-pyside6.qtwebenginewidgets | python3-pyside6, python3-pyside6.qtwidgets | python3-pyside6, python3-pyside6.qtsvg | python3-pyside6, python3-pyside6.qtsvgwidgets | python3-pyside6, python3-cryptography, python3-requests, python3-platformdirs, python3-websockets, ffmpeg, desktop-file-utils, hicolor-icon-theme
+Provides: wheelhouser-web-browser (= 0.24.2-1)
+Homepage: https://wheelhouser.com/products/web-browser.html
+Description: Fast, modern, privacy-focused desktop web browser
+ Wheelhouser Web Browser is a modern desktop browser built with Python and
+ PySide6/QtWebEngine, featuring native dark mode, tabbed browsing, integrated
+ media streaming, robust privacy protections, and rich bookmark management.
+Filename: web-browser_0.24.2-1_all.deb
+Size: 32046420
+MD5sum: fc47fc565fea4125dbdc93a37fd968f6
+SHA1: 8d027dfb5ccf8d77b431e7577096eca380d9c792
+SHA256: 5b43599cd9024adcc299389e2ab004c600f570e44e94fa7bfe3b4322e7c3d506
+
+Package: web-browser
+Version: 0.24.0-1
+Section: web
+Priority: optional
+Architecture: all
+Essential: no
+Maintainer: Steve Rock <steve.rock@wheelhouser.com>
+Depends: python3, python3-pyside6.qtwebenginewidgets | python3-pyside6, python3-pyside6.qtwidgets | python3-pyside6, python3-pyside6.qtsvg | python3-pyside6, python3-pyside6.qtsvgwidgets | python3-pyside6, python3-cryptography, python3-requests, python3-platformdirs, python3-websockets, ffmpeg, desktop-file-utils, hicolor-icon-theme
+Provides: wheelhouser-web-browser (= 0.24.0-1)
+Homepage: https://wheelhouser.com/products/web-browser.html
+Description: Fast, modern, privacy-focused desktop web browser
+ Wheelhouser Web Browser is a modern desktop browser built with Python and
+ PySide6/QtWebEngine, featuring native dark mode, tabbed browsing, integrated
+ media streaming, robust privacy protections, and rich bookmark management.
+Filename: web-browser_0.24.0-1_all.deb
+Size: 30653772
+MD5sum: d96ba4338a312d3d25f9ef8b60ed34d7
+SHA1: 55962a636505df2823ebd66f7c52e6ab2cf828fb
+SHA256: e7d514df49be9a095229423d90dbaeb2ae760ab8caf1639f1473edf4ad41e2bb
+
 Package: antigravity-ide
 Version: 1.0.0-38
 Section: devel
@@ -45,46 +85,6 @@ Size: 378120
 MD5sum: 241d63c545347447f509af80a5db323b
 SHA1: 5476a789b5f1d2f77591b5d6e9a3dc61632e18e8
 SHA256: 3f73a4002ee1779a641bbb10f2817cb367b95239006d0822d68b27847cdbe878
-
-Package: web-browser
-Version: 0.24.0-1
-Section: web
-Priority: optional
-Architecture: all
-Essential: no
-Maintainer: Steve Rock <steve.rock@wheelhouser.com>
-Depends: python3, python3-pyside6.qtwebenginewidgets | python3-pyside6, python3-pyside6.qtwidgets | python3-pyside6, python3-pyside6.qtsvg | python3-pyside6, python3-pyside6.qtsvgwidgets | python3-pyside6, python3-cryptography, python3-requests, python3-platformdirs, python3-websockets, ffmpeg, desktop-file-utils, hicolor-icon-theme
-Provides: wheelhouser-web-browser (= 0.24.0-1)
-Homepage: https://wheelhouser.com/products/web-browser.html
-Description: Fast, modern, privacy-focused desktop web browser
- Wheelhouser Web Browser is a modern desktop browser built with Python and
- PySide6/QtWebEngine, featuring native dark mode, tabbed browsing, integrated
- media streaming, robust privacy protections, and rich bookmark management.
-Filename: web-browser_0.24.0-1_all.deb
-Size: 30653772
-MD5sum: d96ba4338a312d3d25f9ef8b60ed34d7
-SHA1: 55962a636505df2823ebd66f7c52e6ab2cf828fb
-SHA256: e7d514df49be9a095229423d90dbaeb2ae760ab8caf1639f1473edf4ad41e2bb
-
-Package: web-browser
-Version: 0.23.0-1
-Section: web
-Priority: optional
-Architecture: all
-Essential: no
-Maintainer: Steve Rock <steve.rock@wheelhouser.com>
-Depends: python3, python3-pyside6.qtwebenginewidgets | python3-pyside6, python3-pyside6.qtwidgets | python3-pyside6, python3-pyside6.qtsvg | python3-pyside6, python3-pyside6.qtsvgwidgets | python3-pyside6, python3-cryptography, python3-requests, python3-platformdirs, python3-websockets, ffmpeg, desktop-file-utils, hicolor-icon-theme
-Provides: wheelhouser-web-browser (= 0.23.0-1)
-Homepage: https://wheelhouser.com/products/web-browser.html
-Description: Fast, modern, privacy-focused desktop web browser
- Wheelhouser Web Browser is a modern desktop browser built with Python and
- PySide6/QtWebEngine, featuring native dark mode, tabbed browsing, integrated
- media streaming, robust privacy protections, and rich bookmark management.
-Filename: web-browser_0.23.0-1_all.deb
-Size: 30652692
-MD5sum: 212d236693c93d0384ae0a48d8b0564c
-SHA1: 7e018c8729b4b4c71e0d0e6e49b388942349be44
-SHA256: 63d0c45c88a527cb83c56e5090bc47ce34f14c1447eaff520f9706856cb9c8ba
 
 Package: terminal
 Version: 0.32.0-1

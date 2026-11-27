@@ -5,13 +5,13 @@ Codename: 26.04
 Architectures: all amd64
 Components: main
 Description: Wheelhouser LLC Ubuntu 26.04 Package Repository
-Date: Thu, 26 Nov 2026 19:58:27 GMT
+Date: Fri, 27 Nov 2026 18:01:46 GMT
 MD5Sum:
- 95d55c18ff8959d7e2e066dd228cddd4 11976 Packages
- 9d58f6bc601ecec60d8cab17b5af4ba9 3306 Packages.gz
+ 042a8636ee3edab3474162951d1d0923 11976 Packages
+ 9c37e9057bac68fc7684b29f9cee7eaf 3309 Packages.gz
 SHA1:
- 6cbfb79739e7d37ed1d31ed4a5f3078c14e6c677 11976 Packages
- 8196090055d210f50a89fb6cbdab68ce98f840b5 3306 Packages.gz
+ 90e2b02313c0d0f8e1c103e3eb775ae446de4dba 11976 Packages
+ 7428caf9aa9afd05a06d20126849d3a82645c191 3309 Packages.gz
 SHA256:
- 0e580b615375017156b26fb3407815ab74dcee6bb9e135552eb96fbf542c3199 11976 Packages
- 8e548693e31f379e8351e87ad778d3623939a5e4653869e4e53c9a355efb41de 3306 Packages.gz
+ 84649537f59e4dcae8a042af52c36b2ed51ea3f7f9f66619991694e7d0392753 11976 Packages
+ ebe29836f72102ef0cc1208cf8a35d8ada55c188144edf5507d172ddcfa705f5 3309 Packages.gz
