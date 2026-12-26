@@ -1,3 +1,41 @@
+Package: git-tools
+Version: 1.11.1-2
+Section: devel
+Priority: optional
+Architecture: all
+Essential: no
+Maintainer: Wheelhouser LLC <developer@wheelhouser.com>
+Depends: git, bash, python3
+Provides: wheelhouser-git-tools (= 1.11.1-2)
+Homepage: https://wheelhouser.com
+Description: Wheelhouser Git Tools - Cross-Platform Git Automation Suite
+ Unified enterprise Git workflow automation providing standardized push, pull,
+ branch tracking, and pre-commit security audits.
+Filename: git-tools_1.11.1-2_all.deb
+Size: 193424
+MD5sum: b18d968c6ccdf463da62cf18e83d9ae5
+SHA1: 98be89f368f50028eb41b4d48ad3ac2c3d0790a1
+SHA256: bd5963e5f1d239a4a2ed69978cf65b68581083f7a09a797316f4664dafd0b6b5
+
+Package: git-tools
+Version: 1.10.1-1
+Section: devel
+Priority: optional
+Architecture: all
+Essential: no
+Maintainer: Wheelhouser LLC <developer@wheelhouser.com>
+Depends: git, bash, python3
+Provides: wheelhouser-git-tools (= 1.10.1-1)
+Homepage: https://wheelhouser.com
+Description: Wheelhouser Git Tools - Cross-Platform Git Automation Suite
+ Unified enterprise Git workflow automation providing standardized push, pull,
+ branch tracking, and pre-commit security audits.
+Filename: git-tools_1.10.1-1_all.deb
+Size: 169322
+MD5sum: 8be45c5b5bcf676d0134f83a5552bcd7
+SHA1: 989add94e3721a49a0b98efad069b559e9e4984a
+SHA256: f808dc36e3543c895caf3b95c82dbc5aaed3441796353517035d6cb14309079c
+
 Package: web-browser
 Version: 0.24.2-1
 Section: web
@@ -147,44 +185,6 @@ Size: 15071618
 MD5sum: 66f7a21f03e155013cae550afb1a25f6
 SHA1: bafb951b576a27b1237c9734217352db677947d3
 SHA256: 40e390435b9fa46af1344f427c55a8a26392680269ee4d08513432e2671cd7ce
-
-Package: git-tools
-Version: 1.10.1-1
-Section: devel
-Priority: optional
-Architecture: all
-Essential: no
-Maintainer: Wheelhouser LLC <developer@wheelhouser.com>
-Depends: git, bash, python3
-Provides: wheelhouser-git-tools (= 1.10.1-1)
-Homepage: https://wheelhouser.com
-Description: Wheelhouser Git Tools - Cross-Platform Git Automation Suite
- Unified enterprise Git workflow automation providing standardized push, pull,
- branch tracking, and pre-commit security audits.
-Filename: git-tools_1.10.1-1_all.deb
-Size: 169322
-MD5sum: 8be45c5b5bcf676d0134f83a5552bcd7
-SHA1: 989add94e3721a49a0b98efad069b559e9e4984a
-SHA256: f808dc36e3543c895caf3b95c82dbc5aaed3441796353517035d6cb14309079c
-
-Package: git-tools
-Version: 1.9.1-3
-Section: devel
-Priority: optional
-Architecture: all
-Essential: no
-Maintainer: Wheelhouser LLC <developer@wheelhouser.com>
-Depends: git, bash, python3
-Provides: wheelhouser-git-tools (= 1.9.1-3)
-Homepage: https://wheelhouser.com
-Description: Wheelhouser Git Tools - Cross-Platform Git Automation Suite
- Unified enterprise Git workflow automation providing standardized push, pull,
- branch tracking, and pre-commit security audits.
-Filename: git-tools_1.9.1-3_all.deb
-Size: 165470
-MD5sum: d1e8a5ac0b805573c33169a04d2e8dda
-SHA1: e714877901073126f8487e9c59ef44cca7dff453
-SHA256: 360df2339a61cbcb689fc4d43acdf9f0ff48bc8b54b8a9541202d09f675c806b
 
 Package: auto-updates
 Version: 1.4.3-1

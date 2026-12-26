@@ -5,13 +5,13 @@ Codename: 13
 Architectures: all amd64
 Components: main
 Description: Wheelhouser LLC Debian 13 Package Repository
-Date: Fri, 27 Nov 2026 18:01:45 GMT
+Date: Sat, 26 Dec 2026 18:13:47 GMT
 MD5Sum:
- b1d37096419734a485deeb285e75c13e 11976 Packages
- 0782adb2d1ecffe8384c33b608b38e11 3299 Packages.gz
+ 1719962b02727e8b602bd89df983b6a9 11979 Packages
+ ae074f914e9cfc17179b7ff7291f9bb8 3287 Packages.gz
 SHA1:
- 9ba0db5aa965e0f6ecd234a197de546e32e7806b 11976 Packages
- db9895db788d40c7d078b5695768da78ea2d1c00 3299 Packages.gz
+ e49e4678e64ceead5ca3792a6e560f7cb7583d7e 11979 Packages
+ 32dc573c24c83f4d485c7d0890be7382b3b82836 3287 Packages.gz
 SHA256:
- 9fe6d0c4c6de1feffd25ff107c473c43b6aa3854d515af6ca769e7ca8066f66a 11976 Packages
- fdf2e9eefc0f321a5ae02def61b5576e9670b07f8c2e960108339b05996335d9 3299 Packages.gz
+ b3f4c8ec0cfd52a642ca5580bb8e7abdd2196d4ca4f5ad55a4bbd660fa6917c6 11979 Packages
+ b2e512acd3a9a6781c44ea4ddd76d604efaa2ac06db441f62c373e67ec60f55a 3287 Packages.gz
